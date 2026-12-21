@@ -101,17 +101,19 @@
           <h2>Information We Collect</h2>
           <p>We may collect the following types of personal information:</p>
           <ul>
-            <li><strong>Basic Info:</strong> Name and Email address.</li>
+            <li><strong>Basic Info:</strong> Name and email address.</li>
             <li><strong>AI Interaction Data:</strong> Text or inputs you provide to the AI Tutor for learning purposes.</li>
-            <li><strong>Voice Data (Local):</strong> Temporary audio signals used specifically for interactive features.</li>
+            <li><strong>Voice Data:</strong> Microphone audio used when you choose a speech-recognition activity, as described below.</li>
             <li><strong>Learning and account data:</strong> Learning and activity progress, preferences, and subscription status associated with your App account.</li>
             <li><strong>Feedback and messages:</strong> Feedback and other information you choose to share through the App, along with related communications.</li>
-            <li><strong>Technical Data:</strong> Device information and diagnostic logs. Subscription analytics collection is disabled in this release.</li>
+            <li><strong>Technical Data:</strong> App and device information, installation identifiers, diagnostic and SDK performance information, and subscription analytics as described below.</li>
           </ul>
           <p>We use third-party services to process this information. Please review their privacy policies:</p>
           <ul>
             <li><a href="https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy" target="_blank">Alibaba Cloud (AI Service)</a></li>
             <li><a href="https://firebase.google.com/support/privacy/" target="_blank">Google Firebase</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank">Google Analytics</a></li>
+            <li><a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/" target="_blank">Apple Speech Recognition</a></li>
           </ul>
         </section>
 
@@ -128,18 +130,21 @@
         </section>
 
         <section class="mb-4">
+          <h2>Subscription Analytics</h2>
+          <p>We may enable Google Analytics for Firebase to measure and improve the subscription experience. Collection is disabled by default and is enabled only for eligible production App Store installations through a remote configuration setting.</p>
+          <p>Our subscription events record the entry point, subscription status on entry, the monthly or yearly plan, and purchase and entitlement outcomes. The Analytics SDK also processes an app-instance identifier, automatically collected usage and purchase events, and device and app information. Firebase Remote Config processes installation and technical information to retrieve configuration settings.</p>
+          <p>The App disables IDFV collection and automatic screen reporting and denies advertising storage, advertising user data, and advertising personalization consent. Subscription analytics events omit account names, email addresses, learning content, and AI conversations.</p>
+          <p>Our current Google Analytics retention settings keep event-level data for 2 months and user-level data for 14 months. New activity can restart the user-level retention period. Aggregated reports may be retained for longer. You can contact us using the address below with questions about analytics data or your privacy rights.</p>
+        </section>
+
+        <section class="mb-4">
           <h2>AI Data Processing</h2>
           <p>When you use AI or cloud voice services, relevant text may be shared with Alibaba Cloud to provide the requested response or speech. Please avoid including personal information in AI prompts. We do not use your AI interactions for third-party marketing purposes.</p>
         </section>
 
         <section class="mb-4">
           <h2>Voice Recognition Service</h2>
-          <p>Some interactive features use the microphone for on-device speech recognition.</p>
-          <ul>
-            <li><strong>On-Device Processing:</strong> Voice recognition is performed <strong>entirely on your local device</strong> using system-native frameworks.</li>
-            <li><strong>Privacy First:</strong> We <strong>do not</strong> record, store, or upload your audio data to our servers or any third parties.</li>
-            <li>Audio signals are processed in real-time and discarded immediately after the interaction is completed.</li>
-          </ul>
+          <p>Some interactive learning features use Apple Speech Recognition with your microphone and speech recognition permissions. Depending on device and language support, the system may send audio to Apple for speech processing. Our App uses the recognition result for the learning activity and does not save microphone recordings to our own servers. Apple handles speech processing under its <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">speech and dictation privacy information</a>. You can manage microphone and speech-recognition access in iOS Settings.</p>
         </section>
 
         <section class="mb-4">
@@ -149,7 +154,7 @@
 
         <section class="mb-4">
           <h2>Storage and Security</h2>
-          <p>Your data is stored securely on <strong>Google Firebase</strong>. We take reasonable measures to protect your information, but please note that no method of electronic storage is 100% secure.</p>
+          <p>Account and learning records are stored using Google Firebase. Some settings, learning records, and chat history are stored on your device. Our service providers may also process data as described above. We take reasonable measures to protect information, but no method of electronic storage is completely secure.</p>
         </section>
 
         <section class="mb-4">
@@ -159,7 +164,7 @@
 
         <section class="mb-4">
           <h2>Your Rights and Choices</h2>
-          <p>You have the right to access, correct, or delete your personal information. You can manage your account settings or request account deletion in the App, or contact us for assistance. When you delete your account, we remove associated learning and communication data as part of account cleanup. We may retain records required for legal or accounting purposes and statistics that no longer identify you. Apple manages App Store subscription billing. You can manage or cancel an active subscription separately in your Apple Account settings.</p>
+          <p>You have the right to access, correct, or delete your personal information. You can manage your account settings or request account deletion in the App, or contact us for assistance. Account deletion initiates removal of account-related data. Some information may remain in backups, legally required records, or service provider systems for applicable retention periods. Contact us if you need further assistance. We may also retain statistics that no longer identify you. Apple manages App Store subscription billing. You can manage or cancel an active subscription separately in your Apple Account settings.</p>
         </section>
 
         <section class="mb-4">
@@ -170,7 +175,7 @@
         <section class="mb-4">
           <h2>Contact Us</h2>
           <p>If you have any questions, please contact us at: <a href="mailto:info@lergeedtech.com">info@lergeedtech.com</a></p>
-          <p class="mt-3 text-white-50 small">Effective Date: 2026-04-20</p>
+          <p class="mt-3 text-white-50 small">Effective Date: 2026-12-22</p>
         </section>
       </div>
     </div>
