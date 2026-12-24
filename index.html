@@ -1,125 +1,112 @@
 <!doctype html>
-<html lang="en" class="h-100" data-bs-theme="dark">
-  <head><script src="./assets/js/color-modes.js"></script>
-
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="华文宝 - 专为新加坡小学生设计的华文学习App">
-    <meta name="author" content="Lerge Edtech Pte. Ltd.">
-    <title>乐知教育科技 | Lerge Edtech</title>
-
-    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
-    <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
-
-    <link href="./assets/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="cover.css" rel="stylesheet">
-
-    <style>
-      #lang-toggle {
-        cursor: pointer;
-        color: rgba(255, 255, 255, 0.75);
-        background: rgba(255, 255, 255, 0.05);
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        padding: 4px 12px;
-        border-radius: 20px;
-        font-size: 0.8rem;
-        font-weight: 500;
-        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        backdrop-filter: blur(4px);
-        text-decoration: none;
-      }
-      #lang-toggle:hover {
-        color: #fff;
-        background: rgba(255, 255, 255, 0.15);
-        border-color: rgba(255, 255, 255, 0.5);
-        transform: translateY(-1px);
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-      }
-
-      .footer-link {
-        color: rgba(255, 255, 255, 0.5);
-        text-decoration: none;
-        margin: 0 10px;
-        font-size: 0.9rem;
-      }
-      .footer-link:hover {
-        color: #fff;
-        text-decoration: underline;
-      }
-
-      .logo-img {
-        border-radius: 20%; /* Q版风格常用的圆角 */
-        box-shadow: 0 0 20px rgba(0,0,0,0.5);
-      }
-
-    </style>
-  </head>
-  <body class="d-flex h-100 text-center text-bg-dark">
-    
-<div class="cover-container d-flex w-100 h-100 p-3 mx-auto flex-column">
-  <header class="mb-auto">
-    <div>
-      <h3 class="float-md-start mb-0" id="company-name" data-zh="乐知教育科技" data-en="Lerge Edtech">乐知教育科技</h3>
-      <nav class="nav nav-masthead justify-content-center float-md-end align-items-center">
-        <a class="nav-link fw-bold py-1 px-0 active me-3" id="nav-home" data-zh="首页" data-en="Home" href="#">首页</a>
-        <a id="lang-toggle">English</a>
+<html lang="zh-Hans-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="跟着新加坡小学华文教材，使用图文字卡、每日智能复习和趣味闯关学习字词。iPhone、iPad 可用，部分课程免费。">
+  <meta name="author" content="Lerge Edtech Pte. Ltd.">
+  <meta name="theme-color" content="#f9f8f1">
+  <title>华文宝｜新加坡小学华文学习与复习 App</title>
+  <link rel="canonical" href="https://lergeedtech.com/">
+  <link rel="alternate" hreflang="zh-Hans-SG" href="https://lergeedtech.com/">
+  <link rel="alternate" hreflang="en-SG" href="https://lergeedtech.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://lergeedtech.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="华文宝｜新加坡小学华文学习与复习 App">
+  <meta property="og:description" content="跟着新加坡小学华文教材，使用图文字卡、每日智能复习和趣味闯关学习字词。iPhone、iPad 可用，部分课程免费。">
+  <meta property="og:url" content="https://lergeedtech.com/">
+  <meta property="og:image" content="https://lergeedtech.com/logo.png">
+  <meta property="og:locale" content="zh_SG">
+  <link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png">
+  <link rel="stylesheet" href="./homepage.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <img src="./assets/marketing/logo.png" width="42" height="42" alt="">
+        <span>华文宝</span>
+      </a>
+      <nav aria-label="语言">
+        <a class="language" href="./en/" lang="en-SG" hreflang="en-SG">English</a>
       </nav>
     </div>
   </header>
-
-  <main class="px-3">
-    <div class="text-center">
-      <img src="logo.png" alt="华文宝 Logo" width="200" height="200" class="img-fluid my-3 rounded-rectangle">
-    </div>
-    <p class="lead fw-bold px-md-5" style="font-size: 1.4rem; line-height: 1.6;"
-      data-zh="专为新加坡小学生设计的华文学习App，<br>让学习华文高效有趣，让孩子爱上华文！" 
-      data-en="Chinese learning App specifically designed for Singapore primary students,<br>making learning efficient and fun!">
-      专为新加坡小学生设计的华文学习App，<br>
-      让学习华文高效有趣，让孩子爱上华文！
-    </p>
-    <p class="lead mt-4">
-      <a href="https://apps.apple.com/app/id1613738727" class="btn btn-lg">
-        <img src="download.png" alt="Download App" class="svg-button">
-      </a>
-    </p>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">专为新加坡小一至小六学生设计</p>
+          <h1>跟着学校进度，在家轻松复习华文</h1>
+          <p class="lead">选孩子正在学的一课，看图认字、听读音，再用每日复习巩固学过的字词。让孩子找到自己的学习节奏和乐趣，家长也少一些负担。</p>
+          <a class="store-link" href="https://apps.apple.com/sg/app/huawenbao-sg-primary-chinese/id1613738727" aria-label="在 App Store 免费下载华文宝"><img src="./assets/marketing/download.png" width="522" height="177" alt="在 App Store 免费下载华文宝"></a>
+          <p class="note">适用于 iPhone 和 iPad。部分课程免费，完整内容需订阅。</p>
+        </div>
+        <figure class="hero-art">
+          <div class="phone hero-phone"><img src="./assets/marketing/card.webp" width="720" height="1564" fetchpriority="high" decoding="async" alt="华文宝第一课图文字卡，展示衣字、拼音、衣服配图及相关词语"></div>
+          <figcaption>华文宝 App 实际学习画面</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section practice" aria-labelledby="practice-heading">
+      <div class="wrap">
+        <h2 id="practice-heading" class="section-title">从今天学过的一课开始</h2>
+        <p class="section-intro">忙碌的家庭也可以从几分钟的练习开始。试试这个简单的复习方法。</p>
+        <ol class="steps">
+            <li><h3>选一课</h3><p>跟着孩子在学校的华文学习进度，选择相应的课本和课程。</p></li>
+            <li><h3>看图、听读、认字</h3><p>先看字和配图，听一听读音，再试着说出认识的字词。</p></li>
+            <li><h3>隔天再练一次</h3><p>利用每日复习回顾学过的字词，按自己的节奏继续。</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="features-heading">
+      <div class="wrap">
+        <h2 id="features-heading" class="section-title">帮助孩子慢慢建立学习信心</h2>
+        <p class="section-intro">从记住一个字到愿意再回来练习，为不同的学习需求提供帮助。</p>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-visual"><div class="phone"><img src="./assets/marketing/daily.webp" width="540" height="1173" loading="lazy" decoding="async" alt="每日复习画面，显示雨衣词卡与认识、不认识选项"></div></div>
+            <div class="feature-copy"><h3>每日智能复习</h3><p>学过的字容易忘？每日复习使用智能间隔重复算法，让复习更高效。</p></div>
+          </article>
+          <article class="feature">
+            <div class="feature-visual game"><img src="./assets/marketing/game.webp" width="960" height="442" loading="lazy" decoding="async" alt="华文记忆配对小游戏，展示待配对的衣字和雨字"></div>
+            <div class="feature-copy"><h3>趣味闯关与秘密基地</h3><p>通过华文小游戏和学习奖励，让孩子有更多愿意学习华文的动力。</p></div>
+          </article>
+          <article class="feature">
+            <div class="feature-visual"><div class="phone"><img src="./assets/marketing/ai.webp" width="540" height="1173" loading="lazy" decoding="async" alt="AI 华文伙伴小乐在字卡页面等待用户提问"></div></div>
+            <div class="feature-copy"><h3>AI 华文伙伴</h3><p>孩子遇到不懂的字词，可以向 AI 华文伙伴提问，进一步理解字词的意思和用法。</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section practice" aria-labelledby="questions-heading">
+      <div class="wrap">
+        <h2 id="questions-heading" class="section-title">下载前，你可能想知道</h2>
+        <dl class="questions">
+          <dt>适合哪个年级的孩子？</dt><dd>华文宝面向新加坡小一至小六学生，提供普通华文和高级华文课本学习内容。</dd>
+          <dt>家长的华文不太好，也能帮助孩子吗？</dt><dd>当然可以。孩子可以通过图文字卡和本课闯关跟着华文宝练习，遇到不懂的字词还可以问 AI 华文伙伴。您的陪伴和鼓励对孩子非常重要。</dd>
+          <dt>下载后可以免费学习吗？</dt><dd>可以免费下载安装。部分课程开放体验，完整课程和订阅功能需付费订阅。订阅资格和实际价格以 App Store 显示为准。</dd>
+        </dl>
+        <div class="cta-panel">
+          <div><h2>先免费体验第一课</h2><p>下载华文宝，选择普通华文 1A 第一课，从熟悉的字词开始。</p></div>
+          <div><a class="store-link" href="https://apps.apple.com/sg/app/huawenbao-sg-primary-chinese/id1613738727" aria-label="在 App Store 免费下载华文宝"><img src="./assets/marketing/download.png" width="522" height="177" alt="在 App Store 免费下载华文宝"></a><p class="note">适用于 iPhone 和 iPad。部分课程免费，完整内容需订阅。</p></div>
+        </div>
+      </div>
+    </section>
   </main>
-
-  <footer class="mt-auto text-white-50">
-    <div class="mb-3">
-      <a href="hwb/terms/index.html" class="footer-link">Terms of Use</a>
-      <span class="text-white-50">|</span>
-      <a href="hwb/privacy/index.html" class="footer-link">Privacy Policy</a>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>乐知教育科技 Lerge Edtech Pte. Ltd. · UEN 202431703H</p>
+      <div class="footer-links">
+        <a href="mailto:info@lergeedtech.com">联系邮箱</a>
+        <a href="./hwb/terms/">使用条款</a>
+        <a href="./hwb/privacy/">隐私政策</a>
+      </div>
+      <p>© Lerge Edtech Pte. Ltd. All rights reserved.</p>
     </div>
-
-    <!-- Legal Compliance Information -->
-    <p class="text-white">乐知教育科技 Lerge Edtech Pte. Ltd. | UEN: 202431703H</p>
-
-    <!-- Copyright Notice -->
-    <p>&copy; <span id="current-year"></span> Lerge Edtech Pte. Ltd.  All rights reserved.</p>
   </footer>
-
-  <script>
-      // 中英文切换
-      const langToggle = document.getElementById('lang-toggle');
-      let currentLang = 'zh';
-
-      langToggle.addEventListener('click', () => {
-          currentLang = currentLang === 'zh' ? 'en' : 'zh';
-          
-          langToggle.innerText = currentLang === 'zh' ? 'English' : '中文';
-          
-          // 使用 innerHTML 确保 <br> 生效，并与 data 属性完全对应
-          document.querySelectorAll('[data-zh]').forEach(el => {
-              el.innerHTML = el.getAttribute(`data-${currentLang}`);
-          });
-      });
-
-      // 获取当前年份并填充到指定 ID 的元素中
-      document.getElementById('current-year').textContent = new Date().getFullYear();
-  </script>
-</div>
-
-    </body>
+</body>
 </html>
